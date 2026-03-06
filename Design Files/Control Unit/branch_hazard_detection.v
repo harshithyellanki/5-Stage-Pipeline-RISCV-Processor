@@ -10,9 +10,9 @@ module branch_hazard_detection (
     output FLAG_bypass_sign
 );
 
-reg zero_flag_stall_cntrl;
-reg ovfl_flag_stall_cntrl;
-reg sign_flag_stall_cntrl;
+wire zero_flag_stall_cntrl;
+wire ovfl_flag_stall_cntrl;
+wire sign_flag_stall_cntrl;
 
 wire EX_sets_zero_flag;
 wire MEM_sets_zero_flag;

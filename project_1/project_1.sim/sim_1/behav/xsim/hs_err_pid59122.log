@@ -1,0 +1,23 @@
+#
+# An unexpected error has occurred (6)
+#
+Stack:
+/lib64/libc.so.6(+0x36400) [0x7fe61a371400]
+/lib64/libc.so.6(gsignal+0x37) [0x7fe61a371387]
+/lib64/libc.so.6(abort+0x148) [0x7fe61a372a78]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/Default/libstdc++.so.6(_ZN9__gnu_cxx27__verbose_terminate_handlerEv+0x15d) [0x7fe61a9af33d]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/Default/libstdc++.so.6(+0x8e316) [0x7fe61a9ad316]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/Default/libstdc++.so.6(+0x8e361) [0x7fe61a9ad361]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/Default/libstdc++.so.6(+0x8ee2f) [0x7fe61a9ade2f]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(+0x31121e) [0x7fe5c72a021e]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(SG_Model::WaveformRender::render(SG_Model::WVDataObject const&)+0xb5) [0x7fe5c72ac455]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(WaveViewer::WVWaveformPanel::WaveformTraverser::drawWaveform(SG_Model::WVDataObject const*, int, int)+0x602) [0x7fe5c7336412]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(WaveViewer::WVWaveformPanel::WaveformTraverser::handleItemSize(WaveViewer::WVTreeWVObjectModel::ITraverseHandler::TraverseItem const&)+0x4a) [0x7fe5c733657a]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(WaveViewer::WVTreeWVObjectModel::traverseYRange(SG_Model::WVDataObject const*, WaveViewer::WVTreeWVObjectModel::ITraverseHandler&, int, int, int&, int&) const+0x294) [0x7fe5c7316f84]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(WaveViewer::WVTreeWVObjectModel::traverseYRange(SG_Model::WVDataObject const*, WaveViewer::WVTreeWVObjectModel::ITraverseHandler&, int, int, int&, int&) const+0x361) [0x7fe5c7317051]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(WaveViewer::WVTreeWVObjectModel::traverseYRange(WaveViewer::WVTreeWVObjectModel::ITraverseHandler&, int, int) const+0x57) [0x7fe5c7317187]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(WaveViewer::WVWaveformPanel::getGraphics(HDGDStringStream&, long&)+0x3c5) [0x7fe5c73355f5]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(WVExecutiveImp::getGraphicsDataSize()+0x10a) [0x7fe5c72ecf8a]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(WVExecutive::getGraphicsDataSize()+0xf) [0x7fe5c72ed4df]
+/apps/reconfig/tools/Xilinx/Vivado/2021.2/lib/lnx64.o/librdi_wavedata.so(Java_ui_views_waveform_waveformi_WVExecutive_1getGraphicsDataSize+0x17) [0x7fe5c7342907]
+[0x7fe5a62e6b04]

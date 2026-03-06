@@ -1,0 +1,831 @@
+#-----------------------------------------------------------
+# Vivado v2021.2 (64-bit)
+# SW Build 3367213 on Tue Oct 19 02:47:39 MDT 2021
+# IP Build 3369179 on Thu Oct 21 08:25:16 MDT 2021
+# Start of session at: Thu Mar  5 14:14:32 2026
+# Process ID: 59122
+# Current directory: /ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor
+# Command line: vivado
+# Log file: /ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/vivado.log
+# Journal file: /ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/vivado.jou
+# Running On: ece-lnx-07, OS: Linux, CPU Frequency: 2000.000 MHz, CPU Physical cores: 32, Host memory: 540639 MB
+#-----------------------------------------------------------
+start_gui
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_es:part0:1.3 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/es/1.3/board.xml as part xcvc1902-vsva2197-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_es:part0:1.3 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/es/1.3/board.xml as part xcvm1802-vsva2197-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.0/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.1 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.1/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.2/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/es/1.0/board.xml as part xczu58dr-fsvg1517-2-i-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.0/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.1 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.1/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.2/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/es/1.0/board.xml as part xczu59dr-ffvf1760-2-i-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/1.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_es:part0:1.3 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/es/1.3/board.xml as part xcvc1902-vsva2197-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_es:part0:1.3 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/es/1.3/board.xml as part xcvm1802-vsva2197-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.0/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.1 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.1/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.2/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/es/1.0/board.xml as part xczu58dr-fsvg1517-2-i-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.0/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.1 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.1/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.2/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/es/1.0/board.xml as part xczu59dr-ffvf1760-2-i-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/1.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_es:part0:1.3 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/es/1.3/board.xml as part xcvc1902-vsva2197-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_es:part0:1.3 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/es/1.3/board.xml as part xcvm1802-vsva2197-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.0/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.1 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.1/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.2/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/es/1.0/board.xml as part xczu58dr-fsvg1517-2-i-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.0/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.1 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.1/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.2/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/es/1.0/board.xml as part xczu59dr-ffvf1760-2-i-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/1.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_es:part0:1.3 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/es/1.3/board.xml as part xcvc1902-vsva2197-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_es:part0:1.3 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/es/1.3/board.xml as part xcvm1802-vsva2197-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.2/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/es/1.0/board.xml as part xczu58dr-fsvg1517-2-i-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.2 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.2/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld_es:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/es/1.0/board.xml as part xczu59dr-ffvf1760-2-i-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:1.0 available at /apps/reconfig/tools/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/1.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+create_project project_1 {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1} -part xa7a12tcpg238-2I
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/apps/reconfig/tools/Xilinx/Vivado/2021.2/data/ip'.
+set_property simulator_language Verilog [current_project]
+add_files -norecurse {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Control.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Main.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top_tb.sv}}
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top_tb.sv}}] -no_script -reset -force -quiet
+remove_files  {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top_tb.sv}}
+export_ip_user_files -of_objects  [get_files {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top.v}}] -no_script -reset -force -quiet
+remove_files  {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top.v}}
+export_ip_user_files -of_objects  [get_files {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Main.v}}] -no_script -reset -force -quiet
+remove_files  {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Main.v}}
+export_ip_user_files -of_objects  [get_files {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Control.v}}] -no_script -reset -force -quiet
+remove_files  {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Control.v}}
+add_files {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Program Counter/pc_control_tb.sv} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/flag_registers.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/MEM_WB_Register.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/metadata_way_array.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Control.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/shifter_ror.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/memory4c.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/unified_memory.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/bit_cell.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU PADDSB/paddsb_4bit.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_word.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/register.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/decoder_3_8.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/ALU_Shifter.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_memory_bridge.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_8bit.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU PADDSB/PaddSb_tb.sv} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/data_way_array.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/hazard_detect.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Program Counter/pc_control.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_miss_handler.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU RED/ALU_RED.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/ID_EX_Register.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/write_decoder_4_16.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Sub/ALU_SUB_tb.sv} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/LLB_LHB/LLB_LHB.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/ALU_Shifter_tb.sv} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/data_set.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top_tb.sv} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/IF_ID_Register.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_9bit.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/read_decoder_4_16.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Sub/ALU_SUB.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_16bit.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/register_file.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/shifter_sll.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/wisc_trace_p3.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/pldff.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_4bit.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_8bit_tb.sv} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/EX_MEM_Register.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU PADDSB/ALU_PADDSB.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU XOR/ALU_XOR.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU RED/ALU_RED_tb.sv} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/register_file_tb.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Main.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder_tb.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/pc_control.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/base3_conv.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/Opcode_decoder.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/decoder_6_64.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/forwarding_unit.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_16bit_tb.sv} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/shifter_sra.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/controlsignal.v}}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder_tb.v}}] -no_script -reset -force -quiet
+remove_files  {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder_tb.v}}
+add_files -norecurse {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder.v}}
+WARNING: [filemgmt 56-12] File '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder.v' cannot be added to the project because it already exists in the project, skipping this file
+add_files {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/Opcode_decoder.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/forwarding_unit.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/hazard_detect.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/controlsignal.v} {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/pc_control.v}}
+WARNING: [filemgmt 56-12] File '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/Opcode_decoder.v' cannot be added to the project because it already exists in the project, skipping this file
+WARNING: [filemgmt 56-12] File '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/forwarding_unit.v' cannot be added to the project because it already exists in the project, skipping this file
+WARNING: [filemgmt 56-12] File '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/hazard_detect.v' cannot be added to the project because it already exists in the project, skipping this file
+WARNING: [filemgmt 56-12] File '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v' cannot be added to the project because it already exists in the project, skipping this file
+WARNING: [filemgmt 56-12] File '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/controlsignal.v' cannot be added to the project because it already exists in the project, skipping this file
+WARNING: [filemgmt 56-12] File '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/pc_control.v' cannot be added to the project because it already exists in the project, skipping this file
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'phase3_cpu_tb'
+WARNING: [Vivado 12-12986] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/apps/reconfig/tools/Xilinx/Vivado/2021.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'phase3_cpu_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj phase3_cpu_tb_vlog.prj
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Control
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Main.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Main
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU PADDSB/ALU_PADDSB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_PADDSB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU RED/ALU_RED.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_RED
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Sub/ALU_SUB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_SUB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/ALU_Shifter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Shifter
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Top
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU XOR/ALU_XOR.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_XOR
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_ADD
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_16bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_16bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_1bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_4bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_8bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_8bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_9bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_9bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module D_cache
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit0, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v:82]
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit1, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v:83]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/EX_MEM_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module EX_MEM_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/ID_EX_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ID_EX_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/IF_ID_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module IF_ID_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module I_cache
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit0, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v:81]
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit1, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v:82]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/LLB_LHB/LLB_LHB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LLB_LHB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/MEM_WB_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MEM_WB_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/Opcode_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module opcode_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/base3_conv.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module base3_conv
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/bit_cell.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bit_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_hazard_detection
+ERROR: [VRFC 10-3236] concurrent assignment to a non-net 'zero_flag_stall_cntrl' is not permitted [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v:65]
+ERROR: [VRFC 10-3236] concurrent assignment to a non-net 'ovfl_flag_stall_cntrl' is not permitted [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v:68]
+ERROR: [VRFC 10-3236] concurrent assignment to a non-net 'sign_flag_stall_cntrl' is not permitted [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v:71]
+ERROR: [VRFC 10-2865] module 'branch_hazard_detection' ignored due to previous errors [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v:1]
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-99] Step results log file:'/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/xvlog.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/xvlog.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'phase3_cpu_tb'
+WARNING: [Vivado 12-12986] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/apps/reconfig/tools/Xilinx/Vivado/2021.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'phase3_cpu_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj phase3_cpu_tb_vlog.prj
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Control
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Main.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Main
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU PADDSB/ALU_PADDSB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_PADDSB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU RED/ALU_RED.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_RED
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Sub/ALU_SUB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_SUB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/ALU_Shifter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Shifter
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Top
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU XOR/ALU_XOR.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_XOR
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_ADD
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_16bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_16bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_1bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_4bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_8bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_8bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_9bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_9bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module D_cache
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit0, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v:82]
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit1, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v:83]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/EX_MEM_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module EX_MEM_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/ID_EX_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ID_EX_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/IF_ID_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module IF_ID_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module I_cache
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit0, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v:81]
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit1, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v:82]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/LLB_LHB/LLB_LHB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LLB_LHB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/MEM_WB_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MEM_WB_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/Opcode_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module opcode_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/base3_conv.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module base3_conv
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/bit_cell.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bit_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_hazard_detection
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_memory_bridge.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_memory_bridge
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_miss_handler.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_miss_handler
+ERROR: [VRFC 10-3236] concurrent assignment to a non-net 'memory_address' is not permitted [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_miss_handler.v:49]
+ERROR: [VRFC 10-3236] concurrent assignment to a non-net 'cache_miss_handler_busy' is not permitted [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_miss_handler.v:51]
+ERROR: [VRFC 10-3236] concurrent assignment to a non-net 'memory_enable' is not permitted [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_miss_handler.v:56]
+ERROR: [VRFC 10-2865] module 'cache_miss_handler' ignored due to previous errors [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_miss_handler.v:1]
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/xvlog.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/xvlog.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'phase3_cpu_tb'
+WARNING: [Vivado 12-12986] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/apps/reconfig/tools/Xilinx/Vivado/2021.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'phase3_cpu_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj phase3_cpu_tb_vlog.prj
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Control
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Main.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Main
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU PADDSB/ALU_PADDSB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_PADDSB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU RED/ALU_RED.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_RED
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Sub/ALU_SUB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_SUB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/ALU_Shifter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Shifter
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Top
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU XOR/ALU_XOR.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_XOR
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_ADD
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_16bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_16bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_1bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_4bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_8bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_8bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_9bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_9bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module D_cache
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit0, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v:82]
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit1, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v:83]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/EX_MEM_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module EX_MEM_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/ID_EX_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ID_EX_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/IF_ID_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module IF_ID_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module I_cache
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit0, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v:81]
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit1, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v:82]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/LLB_LHB/LLB_LHB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LLB_LHB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/MEM_WB_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MEM_WB_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/Opcode_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module opcode_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/base3_conv.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module base3_conv
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/bit_cell.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bit_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_hazard_detection
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_memory_bridge.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_memory_bridge
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_miss_handler.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_miss_handler
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_word.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_word
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/controlsignal.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ControlSignal
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cpu
+INFO: [VRFC 10-2458] undeclared symbol ID_bLabel_sel, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v:318]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/data_set.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_set
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/data_way_array.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_way_array
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/decoder_3_8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoder_3_8
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/decoder_6_64.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoder_6_64
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dff
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/flag_registers.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flag_registers
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/forwarding_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module forward_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/hazard_detect.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module hazard_detect
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/memory4c.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module memory4c
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/metadata_way_array.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module metadata_way_array
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU PADDSB/paddsb_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module paddsb
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Program Counter/pc_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc_control
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/pldff.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pldff
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/read_decoder_4_16.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module read_decoder_4_16
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/register_file.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register_file
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/shifter_ror.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module shifter_ror
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/shifter_sll.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module shifter_sll
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/shifter_sra.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module shifter_sra
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/unified_memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module unified_memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/wisc_trace_p3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module wisc_trace_p3
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/write_decoder_4_16.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module write_decoder_4_16
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module phase3_cpu_tb
+INFO: [VRFC 10-2458] undeclared symbol icache_req, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.v:48]
+INFO: [VRFC 10-2458] undeclared symbol icache_hit, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.v:49]
+INFO: [VRFC 10-2458] undeclared symbol dcache_req, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.v:50]
+INFO: [VRFC 10-2458] undeclared symbol dcache_hit, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.v:51]
+INFO: [VRFC 10-311] analyzing module cache_trace_p3
+ERROR: [VRFC 10-3008] 'nested module' not allowed in this dialect. Use SystemVerilog mode [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.v:79]
+ERROR: [VRFC 10-2865] module 'phase3_cpu_tb' ignored due to previous errors [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.v:4]
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/xvlog.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/xvlog.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+export_ip_user_files -of_objects  [get_files {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.v}}] -no_script -reset -force -quiet
+remove_files  {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.v}}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+add_files -fileset sim_1 -norecurse {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.sv}}
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'phase3_cpu_tb'
+WARNING: [Vivado 12-12986] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/apps/reconfig/tools/Xilinx/Vivado/2021.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'phase3_cpu_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L uvm -prj phase3_cpu_tb_vlog.prj
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Control
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Main.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Main
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU PADDSB/ALU_PADDSB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_PADDSB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU RED/ALU_RED.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_RED
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Sub/ALU_SUB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_SUB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/ALU_Shifter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Shifter
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Top
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU XOR/ALU_XOR.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_XOR
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_ADD
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_16bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_16bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_1bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_4bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_8bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_8bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_9bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_9bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module D_cache
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit0, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v:82]
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit1, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/D_cache.v:83]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/EX_MEM_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module EX_MEM_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/ID_EX_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ID_EX_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/IF_ID_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module IF_ID_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module I_cache
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit0, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v:81]
+INFO: [VRFC 10-2458] undeclared symbol LRU_bit1, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v:82]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/LLB_LHB/LLB_LHB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LLB_LHB
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/MEM_WB_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MEM_WB_Register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/Opcode_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module opcode_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/base3_conv.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module base3_conv
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/bit_cell.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bit_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_hazard_detection
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_memory_bridge.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_memory_bridge
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_miss_handler.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_miss_handler
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_word.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_word
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/controlsignal.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ControlSignal
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cpu
+INFO: [VRFC 10-2458] undeclared symbol ID_bLabel_sel, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v:318]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/data_set.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_set
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/data_way_array.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_way_array
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/decoder_3_8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoder_3_8
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/decoder_6_64.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoder_6_64
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dff
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/flag_registers.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flag_registers
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/forwarding_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module forward_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/hazard_detect.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module hazard_detect
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/memory4c.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module memory4c
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/metadata_way_array.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module metadata_way_array
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU PADDSB/paddsb_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module paddsb
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Program Counter/pc_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc_control
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Pipeline Registers/pldff.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pldff
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/read_decoder_4_16.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module read_decoder_4_16
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/register_file.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register_file
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/shifter_ror.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module shifter_ror
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/shifter_sll.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module shifter_sll
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Shifter/shifter_sra.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module shifter_sra
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/unified_memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module unified_memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/wisc_trace_p3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module wisc_trace_p3
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/write_decoder_4_16.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module write_decoder_4_16
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module phase3_cpu_tb
+INFO: [VRFC 10-2458] undeclared symbol icache_req, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.sv:48]
+INFO: [VRFC 10-2458] undeclared symbol icache_hit, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.sv:49]
+INFO: [VRFC 10-2458] undeclared symbol dcache_req, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.sv:50]
+INFO: [VRFC 10-2458] undeclared symbol dcache_hit, assumed default net type wire [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/phase3_cpu_tb.sv:51]
+INFO: [VRFC 10-311] analyzing module cache_trace_p3
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '4' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot phase3_cpu_tb_behav xil_defaultlib.phase3_cpu_tb xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2021.2
+Copyright 1986-1999, 2001-2021 Xilinx, Inc. All Rights Reserved.
+Running: /apps/reconfig/tools/Xilinx/Vivado/2021.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot phase3_cpu_tb_behav xil_defaultlib.phase3_cpu_tb xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by Xilinx, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    C_INCLUDE_PATH
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+ERROR: [VRFC 10-3180] cannot find port 'branch_taken' on this module [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v:318]
+ERROR: [VRFC 10-3180] cannot find port 'stall' on this module [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v:317]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-99] Step results log file:'/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 8428.777 ; gain = 0.000 ; free physical = 295295 ; free virtual = 544989
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'phase3_cpu_tb'
+WARNING: [Vivado 12-12986] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/apps/reconfig/tools/Xilinx/Vivado/2021.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'phase3_cpu_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L uvm -prj phase3_cpu_tb_vlog.prj
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot phase3_cpu_tb_behav xil_defaultlib.phase3_cpu_tb xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2021.2
+Copyright 1986-1999, 2001-2021 Xilinx, Inc. All Rights Reserved.
+Running: /apps/reconfig/tools/Xilinx/Vivado/2021.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot phase3_cpu_tb_behav xil_defaultlib.phase3_cpu_tb xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by Xilinx, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    C_INCLUDE_PATH
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+ERROR: [VRFC 10-3180] cannot find port 'branch_taken' on this module [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v:318]
+ERROR: [VRFC 10-3180] cannot find port 'stall' on this module [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v:317]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+export_ip_user_files -of_objects  [get_files {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Program Counter/pc_control.v}}] -no_script -reset -force -quiet
+remove_files  {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Program Counter/pc_control.v}}
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/pc_control.v}}] -no_script -reset -force -quiet
+remove_files  {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/pc_control.v}}
+add_files -norecurse {{/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/pc_control.v}}
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'phase3_cpu_tb'
+WARNING: [Vivado 12-12986] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/apps/reconfig/tools/Xilinx/Vivado/2021.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'phase3_cpu_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+xvlog --incr --relax -L uvm -prj phase3_cpu_tb_vlog.prj
+INFO: [VRFC 10-2263] Analyzing Verilog file "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/pc_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc_control
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot phase3_cpu_tb_behav xil_defaultlib.phase3_cpu_tb xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2021.2
+Copyright 1986-1999, 2001-2021 Xilinx, Inc. All Rights Reserved.
+Running: /apps/reconfig/tools/Xilinx/Vivado/2021.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot phase3_cpu_tb_behav xil_defaultlib.phase3_cpu_tb xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by Xilinx, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    C_INCLUDE_PATH
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 3 differs from formal bit length 4 for port 'cnd' [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v:296]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 1 for port 'mode' [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder.v:19]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 1 for port 'mode' [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Sub/ALU_SUB.v:18]
+WARNING: [VRFC 10-3091] actual bit length 2 differs from formal bit length 4 for port 'sum' [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_9bit.v:17]
+WARNING: [VRFC 10-5021] port 'stall_pc' is not connected on this instance [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/unified_memory.v:37]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v" Line 2. Module cpu_default doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/flag_registers.v" Line 1. Module flag_registers doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/branch_hazard_detection.v" Line 1. Module branch_hazard_detection doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_16bit.v" Line 2. Module CLA_16bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_4bit.v" Line 1. Module CLA_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_4bit.v" Line 1. Module CLA_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_4bit.v" Line 1. Module CLA_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_4bit.v" Line 1. Module CLA_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_1bit.v" Line 2. Module CLA_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/hazard_detect.v" Line 1. Module hazard_detect doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Control Unit/forwarding_unit.v" Line 1. Module forward_unit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/unified_memory.v" Line 1. Module unified_memory doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/I_cache.v" Line 4. Module I_cache doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/decoder_6_64.v" Line 2. Module decoder_6_64 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/metadata_way_array.v" Line 7. Module metadata_way_array_default doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_word.v" Line 1. Module cache_word(WIDTH=8) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_word.v" Line 1. Module cache_word(WIDTH=8) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_word.v" Line 1. Module cache_word(WIDTH=8) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/cache_cell.v" Line 1. Module cache_cell doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Registers/Register File/dff.v" Line 2. Module dff doesn't have a timescale but at least one module in design has a timescale.
+INFO: [Common 17-14] Message 'XSIM 43-4099' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.dff
+Compiling module xil_defaultlib.flag_registers
+Compiling module xil_defaultlib.branch_hazard_detection
+Compiling module xil_defaultlib.CLA_1bit
+Compiling module xil_defaultlib.CLA_4bit
+Compiling module xil_defaultlib.CLA_16bit
+Compiling module xil_defaultlib.hazard_detect
+Compiling module xil_defaultlib.forward_unit
+Compiling module xil_defaultlib.decoder_6_64
+Compiling module xil_defaultlib.cache_cell
+Compiling module xil_defaultlib.cache_word(WIDTH=8)
+Compiling module xil_defaultlib.metadata_way_array_default
+Compiling module xil_defaultlib.decoder_3_8
+Compiling module xil_defaultlib.pldff(WIDTH=8)
+Compiling module xil_defaultlib.cache_word_default
+Compiling module xil_defaultlib.data_set_default
+Compiling module xil_defaultlib.data_way_array_default
+Compiling module xil_defaultlib.I_cache
+Compiling module xil_defaultlib.D_cache
+Compiling module xil_defaultlib.pldff(WIDTH=16)
+Compiling module xil_defaultlib.pldff(WIDTH=12)
+Compiling module xil_defaultlib.cache_miss_handler
+Compiling module xil_defaultlib.memory4c_default
+Compiling module xil_defaultlib.cache_memory_bridge
+Compiling module xil_defaultlib.unified_memory
+Compiling module xil_defaultlib.IF_ID_Register
+Compiling module xil_defaultlib.opcode_decoder
+Compiling module xil_defaultlib.pc_control
+Compiling module xil_defaultlib.ControlSignal
+Compiling module xil_defaultlib.read_decoder_4_16
+Compiling module xil_defaultlib.write_decoder_4_16
+Compiling module xil_defaultlib.bit_cell
+Compiling module xil_defaultlib.register_default
+Compiling module xil_defaultlib.register_file_default
+Compiling module xil_defaultlib.pldff(WIDTH=4)
+Compiling module xil_defaultlib.pldff(WIDTH=3)
+Compiling module xil_defaultlib.ID_EX_Register
+Compiling module xil_defaultlib.ALU_Control
+Compiling module xil_defaultlib.ALU_ADD
+Compiling module xil_defaultlib.ALU_SUB
+Compiling module xil_defaultlib.ALU_XOR
+Compiling module xil_defaultlib.paddsb
+Compiling module xil_defaultlib.ALU_PADDSB
+Compiling module xil_defaultlib.CLA_8bit
+Compiling module xil_defaultlib.CLA_9bit
+Compiling module xil_defaultlib.ALU_RED
+Compiling module xil_defaultlib.base3_conv
+Compiling module xil_defaultlib.shifter_sll
+Compiling module xil_defaultlib.shifter_sra
+Compiling module xil_defaultlib.shifter_ror
+Compiling module xil_defaultlib.ALU_Shifter
+Compiling module xil_defaultlib.ALU_Main
+Compiling module xil_defaultlib.ALU_Top
+Compiling module xil_defaultlib.LLB_LHB
+Compiling module xil_defaultlib.EX_MEM_Register
+Compiling module xil_defaultlib.MEM_WB_Register
+Compiling module xil_defaultlib.cpu_default
+Compiling module xil_defaultlib.wisc_trace_p3_1
+Compiling module xil_defaultlib.cache_trace_p3
+Compiling module xil_defaultlib.phase3_cpu_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot phase3_cpu_tb_behav
+run_program: Time (s): cpu = 00:00:16 ; elapsed = 00:00:15 . Memory (MB): peak = 8522.855 ; gain = 0.000 ; free physical = 294999 ; free virtual = 544762
+INFO: [USF-XSim-69] 'elaborate' step finished in '15' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "phase3_cpu_tb_behav -key {Behavioral:sim_1:Functional:phase3_cpu_tb} -tclbatch {phase3_cpu_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source phase3_cpu_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Simulation starting
+See verilogsim.log and verilogsim.trace for output
+WARNING: File out1 referenced on /ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/memory4c.v at line 59 cannot be opened for reading. Please ensure that this file is available in the current working directory.
+(NOTICE: ignoring on clk 6) REG:  0 VALUE: 0x0000
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'phase3_cpu_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:23 ; elapsed = 00:00:20 . Memory (MB): peak = 8583.801 ; gain = 60.945 ; free physical = 294654 ; free virtual = 544438
+run all
+run: Time (s): cpu = 00:00:05 ; elapsed = 00:00:21 . Memory (MB): peak = 8592.820 ; gain = 7.016 ; free physical = 294689 ; free virtual = 544477
+run 10 us
+relaunch_sim
+INFO: xsimkernel Simulation Memory Usage: 231892 KB (Peak: 263704 KB), Simulation CPU Usage: 20030 ms

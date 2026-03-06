@@ -1,0 +1,64 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../Design Files/ALU/ALU_Control.v" \
+"../../../../../Design Files/ALU/ALU_Main.v" \
+"../../../../../Design Files/ALU/ALU PADDSB/ALU_PADDSB.v" \
+"../../../../../Design Files/ALU/ALU RED/ALU_RED.v" \
+"../../../../../Design Files/ALU/ALU Sub/ALU_SUB.v" \
+"../../../../../Design Files/ALU/ALU Shifter/ALU_Shifter.v" \
+"../../../../../Design Files/ALU/ALU_Top.v" \
+"../../../../../Design Files/ALU/ALU XOR/ALU_XOR.v" \
+"../../../../../Design Files/ALU/ALU Adder/ALU_adder.v" \
+"../../../../../Design Files/ALU/CLA/CLA_16bit.v" \
+"../../../../../Design Files/ALU/CLA/CLA_1bit.v" \
+"../../../../../Design Files/ALU/CLA/CLA_4bit.v" \
+"../../../../../Design Files/ALU/CLA/CLA_8bit.v" \
+"../../../../../Design Files/ALU/CLA/CLA_9bit.v" \
+"../../../../../Design Files/Memory/D_cache.v" \
+"../../../../../Design Files/Registers/Pipeline Registers/EX_MEM_Register.v" \
+"../../../../../Design Files/Registers/Pipeline Registers/ID_EX_Register.v" \
+"../../../../../Design Files/Registers/Pipeline Registers/IF_ID_Register.v" \
+"../../../../../Design Files/Memory/I_cache.v" \
+"../../../../../Design Files/ALU/LLB_LHB/LLB_LHB.v" \
+"../../../../../Design Files/Registers/Pipeline Registers/MEM_WB_Register.v" \
+"../../../../../Design Files/Control Unit/Opcode_decoder.v" \
+"../../../../../Design Files/ALU/ALU Shifter/base3_conv.v" \
+"../../../../../Design Files/Registers/Register File/bit_cell.v" \
+"../../../../../Design Files/Control Unit/branch_hazard_detection.v" \
+"../../../../../Design Files/Memory/cache_cell.v" \
+"../../../../../Design Files/Memory/cache_memory_bridge.v" \
+"../../../../../Design Files/Memory/cache_miss_handler.v" \
+"../../../../../Design Files/Memory/cache_word.v" \
+"../../../../../Design Files/Control Unit/controlsignal.v" \
+"../../../../../Design Files/cpu.v" \
+"../../../../../Design Files/Memory/data_set.v" \
+"../../../../../Design Files/Memory/data_way_array.v" \
+"../../../../../Design Files/Memory/decoder_3_8.v" \
+"../../../../../Design Files/Memory/decoder_6_64.v" \
+"../../../../../Design Files/Registers/Register File/dff.v" \
+"../../../../../Design Files/Registers/flag_registers.v" \
+"../../../../../Design Files/Control Unit/forwarding_unit.v" \
+"../../../../../Design Files/Control Unit/hazard_detect.v" \
+"../../../../../Design Files/Memory/memory4c.v" \
+"../../../../../Design Files/Memory/metadata_way_array.v" \
+"../../../../../Design Files/ALU/ALU PADDSB/paddsb_4bit.v" \
+"../../../../../Design Files/Control Unit/pc_control.v" \
+"../../../../../Design Files/Registers/Pipeline Registers/pldff.v" \
+"../../../../../Design Files/Registers/Register File/read_decoder_4_16.v" \
+"../../../../../Design Files/Registers/Register File/register.v" \
+"../../../../../Design Files/Registers/Register File/register_file.v" \
+"../../../../../Design Files/ALU/ALU Shifter/shifter_ror.v" \
+"../../../../../Design Files/ALU/ALU Shifter/shifter_sll.v" \
+"../../../../../Design Files/ALU/ALU Shifter/shifter_sra.v" \
+"../../../../../Design Files/Memory/unified_memory.v" \
+"../../../../../Design Files/wisc_trace_p3.v" \
+"../../../../../Design Files/Registers/Register File/write_decoder_4_16.v" \
+
+sv xil_defaultlib  \
+"../../../../../Design Files/phase3_cpu_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

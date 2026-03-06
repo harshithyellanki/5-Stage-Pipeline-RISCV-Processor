@@ -1,0 +1,49 @@
+#-----------------------------------------------------------
+# Vivado v2021.2 (64-bit)
+# SW Build 3367213 on Tue Oct 19 02:47:39 MDT 2021
+# IP Build 3369179 on Thu Oct 21 08:25:16 MDT 2021
+# Start of session at: Thu Mar  5 14:55:44 2026
+# Process ID: 80924
+# Current directory: /ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor
+# Command line: vivado
+# Log file: /ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/vivado.log
+# Journal file: /ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/vivado.jou
+# Running On: ece-lnx-07, OS: Linux, CPU Frequency: 2000.000 MHz, CPU Physical cores: 32, Host memory: 540639 MB
+#-----------------------------------------------------------
+start_gui
+open_project {/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/project_1/project_1.xpr}
+update_compile_order -fileset sources_1
+launch_simulation
+source phase3_cpu_tb.tcl
+close_sim
+launch_simulation
+source phase3_cpu_tb.tcl
+relaunch_sim
+current_wave_config {Untitled 2}
+add_wave {{/phase3_cpu_tb/DUT/iUNIFIEDMEM/iBRIDGE/iMEM/mem}} 
+set_property display_limit <new_limit> [current_wave_config]
+set_property display_limit <525000> [current_wave_config]
+set_property display_limit 525000 [current_wave_config]
+run all
+relaunch_sim
+run all
+grep -RIn "loadfile" project_1/project_1.sim/sim_1/behav/xsim/*.log
+restart
+relaunch_sim
+run all
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+run all
+relaunch_sim
+run all
+relaunch_sim
+run all
+current_wave_config {Untitled 2}
+add_wave {{/phase3_cpu_tb/DUT/iID_EX_REG/iID_EX_opcode}} 
+relaunch_sim
+run all

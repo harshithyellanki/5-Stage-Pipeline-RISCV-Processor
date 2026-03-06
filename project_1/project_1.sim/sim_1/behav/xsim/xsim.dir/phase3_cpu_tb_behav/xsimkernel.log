@@ -1,0 +1,4 @@
+Running: xsim.dir/phase3_cpu_tb_behav/xsimk -simmode gui -wdb phase3_cpu_tb_behav.wdb -simrunnum 0 -socket 33890
+Design successfully loaded
+Design Loading Memory Usage: 124432 KB (Peak: 124432 KB)
+Design Loading CPU Usage: 210 ms

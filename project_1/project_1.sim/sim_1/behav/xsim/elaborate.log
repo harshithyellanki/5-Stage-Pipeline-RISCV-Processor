@@ -1,0 +1,14 @@
+Vivado Simulator v2021.2
+Copyright 1986-1999, 2001-2021 Xilinx, Inc. All Rights Reserved.
+Running: /apps/reconfig/tools/Xilinx/Vivado/2021.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot phase3_cpu_tb_behav xil_defaultlib.phase3_cpu_tb xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by Xilinx, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 3 differs from formal bit length 4 for port 'cnd' [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/cpu.v:296]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 1 for port 'mode' [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Adder/ALU_adder.v:19]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 1 for port 'mode' [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/ALU Sub/ALU_SUB.v:18]
+WARNING: [VRFC 10-3091] actual bit length 2 differs from formal bit length 4 for port 'sum' [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/ALU/CLA/CLA_9bit.v:17]
+WARNING: [VRFC 10-5021] port 'stall_pc' is not connected on this instance [/ecel/UFAD/sr.yellanki/Desktop/RISC-V Processor/RISC-Processor/Design Files/Memory/unified_memory.v:37]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
